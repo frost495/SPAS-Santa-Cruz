@@ -1,0 +1,16 @@
+{
+  "name": "spas-santa-cruz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=iife --outfile=public/app.bundle.js --minify"
+  },
+  "dependencies": {
+    "@netlify/database": "latest",
+    "@netlify/functions": "^5.2.0",
+    "@netlify/identity": "latest"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
